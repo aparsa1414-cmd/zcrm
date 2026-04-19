@@ -1,0 +1,15 @@
+export default [
+  { title: 'داشبورد', icon: { icon: 'tabler-smart-home' }, to: 'admin-dashboard' },
+  { heading: 'کاربران' },
+  { title: 'تاجران', icon: { icon: 'tabler-users' }, to: 'admin-traders' },
+  { title: 'گروه‌بندی تاجران', icon: { icon: 'tabler-layout-grid' }, to: 'admin-segments' },
+  { heading: 'محصولات' },
+  { title: 'صف تأیید محصولات', icon: { icon: 'tabler-packages' }, to: 'admin-products' },
+  { heading: 'سفارشات' },
+  { title: 'سفارشات', icon: { icon: 'tabler-shopping-cart' }, to: 'admin-orders' },
+  { heading: 'خدمات' },
+  { title: 'درخواست‌های خدمات', icon: { icon: 'tabler-briefcase' }, to: 'admin-services' },
+  { heading: 'محتوا' },
+  { title: 'اطلاعیه‌ها', icon: { icon: 'tabler-speakerphone' }, to: 'admin-announcements' },
+  { title: 'مقالات', icon: { icon: 'tabler-article' }, to: 'admin-articles' },
+]
